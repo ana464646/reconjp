@@ -2,10 +2,20 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.7+-blue.svg) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Mac-green.svg) ![Release](https://img.shields.io/github/v/release/ana464646/reconjp)
 
+**Languages:** 日本語 | [English](README.en.md)
+
 > A reconnaissance toolkit for penetration testing (network, web, OSINT) on Windows and Mac. Use only against authorized targets.
 
 ReconJPは、WindowsとMac環境で動作する包括的なペネトレーションテスト用偵察ツールです。ネットワーク偵察、Webアプリケーション偵察、OSINT情報収集を統合し、効率的な情報収集を支援します。
 日本語で親しみのあるプログラムを目指しました。
+
+## 使用例（ヘルプ表示）
+
+```bash
+python cli.py --help
+```
+
+![使用例](docs/usage.png)
 
 ## 🚀 主な機能
 
